@@ -1,0 +1,19 @@
+0 verbose cli /opt/node22/bin/node /opt/node22/bin/npm
+1 info using npm@10.9.9
+2 info using node@v22.23.5
+3 silly config load:file:/opt/node22/lib/node_modules/npm/npmrc
+4 silly config load:file:/tmp/claude-0/-home-claude/7c2aeec4-9021-5325-8a4d-bae48aa72291/scratchpad/tools/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/opt/node22/etc/npmrc
+7 verbose title npm ls node-unrar-js
+8 verbose argv "ls" "node-unrar-js"
+9 verbose logfile logs-max:10 dir:/home/claude/.npm/_logs/2026-12-02T08_30_59_964Z-
+10 verbose logfile /home/claude/.npm/_logs/2026-12-02T08_30_59_964Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 verbose cwd /tmp/claude-0/-home-claude/7c2aeec4-9021-5325-8a4d-bae48aa72291/scratchpad/tools
+14 verbose os Linux 6.18.44-fc-v1098
+15 verbose node v22.23.5
+16 verbose npm  v10.9.9
+17 verbose exit 1
+18 verbose code 1

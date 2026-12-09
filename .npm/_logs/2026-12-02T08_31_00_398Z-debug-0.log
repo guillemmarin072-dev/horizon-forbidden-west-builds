@@ -1,0 +1,30 @@
+0 verbose cli /opt/node22/bin/node /opt/node22/bin/npm
+1 info using npm@10.9.9
+2 info using node@v22.23.5
+3 silly config load:file:/opt/node22/lib/node_modules/npm/npmrc
+4 silly config load:file:/tmp/claude-0/-home-claude/7c2aeec4-9021-5325-8a4d-bae48aa72291/scratchpad/tools/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/opt/node22/etc/npmrc
+7 verbose title npm i node-unrar-js
+8 verbose argv "i" "node-unrar-js"
+9 verbose logfile logs-max:10 dir:/home/claude/.npm/_logs/2026-12-02T08_31_00_398Z-
+10 verbose logfile /home/claude/.npm/_logs/2026-12-02T08_31_00_398Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest node-unrar-js@*
+15 silly packumentCache full:https://registry.npmjs.org/node-unrar-js cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/node-unrar-js 156ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/node-unrar-js set size:undefined disposed:false
+18 silly placeDep ROOT node-unrar-js@2.0.2 OK for:  want: *
+19 silly reify moves {}
+20 http cache node-unrar-js@https://registry.npmjs.org/node-unrar-js/-/node-unrar-js-2.0.2.tgz 0ms (cache hit)
+21 silly tarball no local data for node-unrar-js@https://registry.npmjs.org/node-unrar-js/-/node-unrar-js-2.0.2.tgz. Extracting by manifest.
+22 http fetch GET 200 https://registry.npmjs.org/node-unrar-js/-/node-unrar-js-2.0.2.tgz 195ms (cache miss)
+23 silly ADD node_modules/node-unrar-js
+24 verbose cwd /tmp/claude-0/-home-claude/7c2aeec4-9021-5325-8a4d-bae48aa72291/scratchpad/tools
+25 verbose os Linux 6.18.44-fc-v1098
+26 verbose node v22.23.5
+27 verbose npm  v10.9.9
+28 verbose exit 0
+29 info ok
