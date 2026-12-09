@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/sitemap.xml
+Sitemap: https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/sitemap.xml
