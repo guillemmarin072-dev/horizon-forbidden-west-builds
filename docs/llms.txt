@@ -1,0 +1,19 @@
+# Horizon Forbidden West Builds (HFW)
+
+> Build recommender for Horizon Forbidden West: pick your game phase and class to get weapons, outfits, upgrades per level, skills, Valor Surges and a materials list. Available in Spanish, English and Japanese.
+
+## Main pages
+- [Español](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/es/): herramienta interactiva
+- [English](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/en/): interactive tool
+- [日本語](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/ja/): インタラクティブツール
+
+## Indexes
+- [Todas las builds (es)](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/es/builds/)
+- [Todo el equipo (es)](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/es/gear/)
+- [All builds (en)](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/en/builds/)
+- [All gear (en)](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/en/gear/)
+- [ビルド一覧 (ja)](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/ja/builds/)
+- [装備一覧 (ja)](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/ja/gear/)
+
+## Sitemap
+- https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/sitemap.xml
