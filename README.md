@@ -1,5 +1,7 @@
 # Builds de Horizon Forbidden West (Java, sin base de datos)
 
+🌍 **Idiomas / Languages / 言語:** [Español](README.md) · [English](README.en.md) · [日本語](README.ja.md)
+
 🌐 **Web online:** [Abrir la web](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/) · [Español](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/es/) · [English](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/en/) · [日本語](https://guillemmarin072-dev.github.io/horizon-forbidden-west-builds/ja/)
 
 Web que recomienda **clase y build** de Horizon Forbidden West según la fase del juego que elijas.
@@ -136,7 +138,7 @@ La página puede leer tu guardado de Horizon Forbidden West y marcar qué armas 
 
 ## Web estática (GitHub Pages)
 
-La carpeta `docs/` contiene la misma web sin servidor Java: `static-api.js` responde en el navegador a lo que antes respondía `/api/*`, a partir de `hfw-data.json`. Cada versión está en `docs/es/` y `docs/en/`.
+La carpeta `docs/` contiene la misma web sin servidor Java: `static-api.js` responde en el navegador a lo que antes respondía `/api/*`, a partir de `hfw-data.json`. Cada versión está en `docs/es/`, `docs/en/` y `docs/ja/`. Además de la herramienta interactiva, cada idioma incluye páginas estáticas por build (`builds/`) y por objeto (`gear/`), un `sitemap.xml` con hreflang y un `llms.txt`, para que los buscadores y las IA puedan leer el contenido sin ejecutar JavaScript.
 
 ## Créditos
 
